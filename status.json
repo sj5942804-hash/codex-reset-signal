@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:16:09.700Z",
+  "updatedAt": "2026-12-11T15:10:39.498Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-10T07:17:48.093Z",
-    "lastSuccessAt": "2026-12-10T07:17:48.093Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-11T15:10:39.489Z",
+    "lastSuccessAt": "2026-12-11T15:10:39.489Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2130890565025968208",
-    "text": "@utsav_sha @OpenAI Welcome!!",
-    "url": "https://x.com/thsottiaux/status/2130890565025968208",
-    "postCreatedAt": "2026-12-10T05:01:15.000Z"
+    "id": "2131157105940038072",
+    "text": "What else should we improvel?",
+    "url": "https://x.com/thsottiaux/status/2131157105940038072",
+    "postCreatedAt": "2026-12-10T22:40:23.000Z"
   },
   "latest": {
     "reset": {
