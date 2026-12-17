@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:21:20.066Z",
+  "updatedAt": "2026-12-17T10:06:09.254Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-16T23:23:38.851Z",
-    "lastSuccessAt": "2026-12-16T23:23:38.851Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-17T10:06:09.245Z",
+    "lastSuccessAt": "2026-12-17T10:06:09.245Z",
+    "lastRunStatus": "checked-6-posts"
   },
   "latestObservedPost": {
-    "id": "2133034930909409477",
-    "text": "@Nonsolay Plot twist would be that top left is also a model",
-    "url": "https://x.com/thsottiaux/status/2133034930909409477",
-    "postCreatedAt": "2026-12-16T03:02:12.000Z"
+    "id": "2133473420990136781",
+    "text": "@bcherny Maybe we should all take 2 months off",
+    "url": "https://x.com/thsottiaux/status/2133473420990136781",
+    "postCreatedAt": "2026-12-17T08:04:36.000Z"
   },
   "latest": {
     "reset": {
