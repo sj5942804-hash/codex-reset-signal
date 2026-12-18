@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:53:39.676Z",
+  "updatedAt": "2026-12-18T23:10:42.991Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T19:53:39.669Z",
-    "lastSuccessAt": "2026-12-18T19:53:39.669Z",
-    "lastRunStatus": "checked-4-posts"
+    "lastCheckedAt": "2026-12-18T23:10:42.983Z",
+    "lastSuccessAt": "2026-12-18T23:10:42.983Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2134010976093561292",
-    "text": "@Xentrilo Welcome",
-    "url": "https://x.com/thsottiaux/status/2134010976093561292",
-    "postCreatedAt": "2026-12-18T19:40:39.000Z"
+    "id": "2134015428137558171",
+    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+    "url": "https://x.com/thsottiaux/status/2134015428137558171",
+    "postCreatedAt": "2026-12-18T19:58:20.000Z"
   },
   "latest": {
     "reset": {
