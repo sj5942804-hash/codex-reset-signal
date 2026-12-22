@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:53:03.938Z",
+  "updatedAt": "2026-12-22T09:37:18.007Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T21:46:53.230Z",
-    "lastSuccessAt": "2026-12-21T21:46:53.230Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-22T09:37:18.000Z",
+    "lastSuccessAt": "2026-12-22T09:37:18.000Z",
+    "lastRunStatus": "checked-14-posts"
   },
   "latestObservedPost": {
-    "id": "2135116346262430156",
-    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
-    "url": "https://x.com/thsottiaux/status/2135116346262430156",
-    "postCreatedAt": "2026-12-21T20:53:00.000Z"
+    "id": "2135269557887451298",
+    "text": "@niodev_ Just you, you're special",
+    "url": "https://x.com/thsottiaux/status/2135269557887451298",
+    "postCreatedAt": "2026-12-22T07:01:48.000Z"
   },
   "latest": {
     "reset": {
